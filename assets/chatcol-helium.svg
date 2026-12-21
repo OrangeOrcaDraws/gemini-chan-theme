@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <radialGradient id="h-glow" cx="50%" cy="100%" r="56%" fx="50%" fy="98%">
+      <stop offset="0%" stop-color="#4E86F2" stop-opacity="0.14"/>
+      <stop offset="48%" stop-color="#D49A2A" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F3F5F9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h-star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B71DC"/>
+      <stop offset="55%" stop-color="#7B8AF5"/>
+      <stop offset="100%" stop-color="#D49A2A"/>
+    </linearGradient>
+    <style>
+      .breathe { animation: breathe 7.4s ease-in-out infinite; transform-origin: 450px 850px; }
+      .orbit-fast { animation: spin 15s linear infinite; transform-origin: 730px 44px; }
+      .orbit-tilt { animation: spin-rev 28s linear infinite; transform-origin: 730px 44px; }
+      .star-pulse { animation: twinkle 4.8s ease-in-out infinite; transform-origin: 846px 44px; }
+      .b1 { animation: floatUp 9.5s ease-in-out infinite; }
+      .b2 { animation: floatUp 11.5s ease-in-out 2.2s infinite; }
+      .b3 { animation: floatUp 8.5s ease-in-out 4.8s infinite; }
+      .b4 { animation: floatUp 12.2s ease-in-out 1.4s infinite; }
+      .b5 { animation: floatUp 10.2s ease-in-out 6.2s infinite; }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spin-rev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.65; transform: scale(0.94); }
+        50% { opacity: 1; transform: scale(1.08); }
+      }
+      @keyframes floatUp {
+        0% { transform: translateY(35px); opacity: 0; }
+        25% { opacity: 0.6; }
+        78% { opacity: 0.38; }
+        100% { transform: translateY(-98px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .breathe, .orbit-fast, .orbit-tilt, .star-pulse, .b1, .b2, .b3, .b4, .b5 { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Top-right fixed emblem: 02 Helium orbital (2) + Gemini star -->
+  <g>
+    <circle cx="730" cy="44" r="22" fill="none" stroke="#3B71DC" stroke-opacity="0.16" stroke-width="0.8"/>
+    <circle cx="730" cy="44" r="16.5" fill="none" stroke="#3B71DC" stroke-opacity="0.34" stroke-width="1"/>
+    <ellipse class="orbit-tilt" cx="730" cy="44" rx="24" ry="8.5" fill="none" stroke="#D49A2A" stroke-opacity="0.22" stroke-width="0.85"/>
+    <circle cx="730" cy="44" r="2.8" fill="#D49A2A" fill-opacity="0.88"/>
+    <g class="orbit-fast">
+      <circle cx="730" cy="27.5" r="2.1" fill="#3B71DC" fill-opacity="0.92"/>
+      <circle cx="730" cy="60.5" r="2.1" fill="#D49A2A" fill-opacity="0.92"/>
+    </g>
+    <text x="762" y="40" fill="#3B71DC" fill-opacity="0.74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.4">02 He</text>
+    <text x="762" y="52" fill="#262D40" fill-opacity="0.46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="7.8" letter-spacing="0.9">HELIUM</text>
+    <g class="star-pulse">
+      <path d="M846,34 Q846,44 856,44 Q846,44 846,54 Q846,44 836,44 Q846,44 846,34 Z" fill="url(#h-star)" fill-opacity="0.88"/>
+      <circle cx="857" cy="36" r="1.2" fill="#D49A2A" fill-opacity="0.7"/>
+    </g>
+  </g>
+
+  <!-- Soft bottom composer aura + buoyant helium bubbles -->
+  <ellipse class="breathe" cx="450" cy="860" rx="430" ry="125" fill="url(#h-glow)"/>
+  <g class="b1">
+    <circle cx="326" cy="762" r="4.2" fill="none" stroke="#3B71DC" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="324.6" cy="760.6" r="1" fill="#FFFFFF" fill-opacity="0.8"/>
+  </g>
+  <g class="b2">
+    <circle cx="434" cy="768" r="2.8" fill="none" stroke="#D49A2A" stroke-opacity="0.52" stroke-width="1"/>
+  </g>
+  <g class="b3">
+    <circle cx="546" cy="758" r="5" fill="none" stroke="#4E86F2" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="544.4" cy="756.2" r="1.2" fill="#FFFFFF" fill-opacity="0.85"/>
+  </g>
+  <g class="b4">
+    <circle cx="654" cy="764" r="3.2" fill="none" stroke="#38A8B8" stroke-opacity="0.46" stroke-width="1"/>
+  </g>
+  <g class="b5">
+    <circle cx="386" cy="772" r="1.8" fill="#3B71DC" fill-opacity="0.55"/>
+    <circle cx="598" cy="770" r="1.8" fill="#D49A2A" fill-opacity="0.58"/>
+  </g>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <radialGradient id="c-glow" cx="50%" cy="100%" r="55%" fx="50%" fy="98%">
+      <stop offset="0%" stop-color="#E2C07D" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#899EFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#1A1B1F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="c-star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#899EFF"/>
+      <stop offset="50%" stop-color="#E2C07D"/>
+      <stop offset="100%" stop-color="#CFA1FE"/>
+    </linearGradient>
+    <style>
+      .breathe { animation: breathe 7.5s ease-in-out infinite; transform-origin: 450px 850px; }
+      .orbit-slow { animation: spin 26s linear infinite; transform-origin: 734px 44px; }
+      .orbit-fast { animation: spin-rev 14s linear infinite; transform-origin: 734px 44px; }
+      .orbit-tilt { animation: spin 34s linear infinite; transform-origin: 734px 44px; }
+      .star-pulse { animation: twinkle 4.6s ease-in-out infinite; transform-origin: 846px 44px; }
+      .p1 { animation: rise 9s ease-in-out infinite; }
+      .p2 { animation: rise 11s ease-in-out 2.5s infinite; }
+      .p3 { animation: rise 8.5s ease-in-out 5s infinite; }
+      .p4 { animation: rise 12s ease-in-out 1.2s infinite; }
+      .p5 { animation: rise 10s ease-in-out 6.4s infinite; }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spin-rev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.65; transform: scale(0.94); }
+        50% { opacity: 1; transform: scale(1.08); }
+      }
+      @keyframes rise {
+        0% { transform: translateY(35px); opacity: 0; }
+        24% { opacity: 0.58; }
+        76% { opacity: 0.38; }
+        100% { transform: translateY(-95px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .breathe, .orbit-slow, .orbit-fast, .orbit-tilt, .star-pulse, .p1, .p2, .p3, .p4, .p5 { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Top-right fixed emblem: 06 Carbon orbital (2,4) + Gemini star (never clipped by composer growth!) -->
+  <g>
+    <circle cx="734" cy="44" r="24" fill="none" stroke="#E2C07D" stroke-opacity="0.14" stroke-width="0.8"/>
+    <circle cx="734" cy="44" r="19" fill="none" stroke="#E2C07D" stroke-opacity="0.28" stroke-width="0.95" stroke-dasharray="3 3"/>
+    <circle cx="734" cy="44" r="11" fill="none" stroke="#899EFF" stroke-opacity="0.34" stroke-width="0.95"/>
+    <ellipse class="orbit-tilt" cx="734" cy="44" rx="26" ry="9" fill="none" stroke="#899EFF" stroke-opacity="0.16" stroke-width="0.8"/>
+    <circle cx="734" cy="44" r="2.8" fill="#E2C07D" fill-opacity="0.82"/>
+    <g class="orbit-fast">
+      <circle cx="734" cy="33" r="1.8" fill="#899EFF" fill-opacity="0.95"/>
+      <circle cx="734" cy="55" r="1.8" fill="#899EFF" fill-opacity="0.95"/>
+    </g>
+    <g class="orbit-slow">
+      <circle cx="734" cy="25" r="2" fill="#E2C07D"/>
+      <circle cx="753" cy="44" r="2" fill="#E2C07D"/>
+      <circle cx="734" cy="63" r="2" fill="#E2C07D"/>
+      <circle cx="715" cy="44" r="2" fill="#E2C07D"/>
+    </g>
+    <text x="768" y="40" fill="#E2C07D" fill-opacity="0.65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.4">06 C</text>
+    <text x="768" y="52" fill="#C6C8CE" fill-opacity="0.4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="7.8" letter-spacing="1">CARBON</text>
+    <g class="star-pulse">
+      <path d="M846,34 Q846,44 856,44 Q846,44 846,54 Q846,44 836,44 Q846,44 846,34 Z" fill="url(#c-star)" fill-opacity="0.88"/>
+      <circle cx="857" cy="36" r="1.2" fill="#E2C07D" fill-opacity="0.65"/>
+    </g>
+  </g>
+
+  <!-- Soft bottom composer aura + drifting diamond motes (adapts seamlessly to any composer height) -->
+  <ellipse class="breathe" cx="450" cy="860" rx="430" ry="125" fill="url(#c-glow)"/>
+  <g class="p1">
+    <polygon points="320,760 324,753 328,760 324,767" fill="#E2C07D" fill-opacity="0.5"/>
+  </g>
+  <g class="p2">
+    <polygon points="432,768 435,763 438,768 435,773" fill="#899EFF" fill-opacity="0.52"/>
+  </g>
+  <g class="p3">
+    <polygon points="548,756 552.5,748 557,756 552.5,764" fill="none" stroke="#E2C07D" stroke-opacity="0.55" stroke-width="1"/>
+  </g>
+  <g class="p4">
+    <polygon points="658,764 661,759 664,764 661,769" fill="#CFA1FE" fill-opacity="0.48"/>
+  </g>
+  <g class="p5">
+    <circle cx="382" cy="772" r="1.6" fill="#E2C07D" fill-opacity="0.6"/>
+    <circle cx="604" cy="770" r="1.5" fill="#899EFF" fill-opacity="0.6"/>
+  </g>
+</svg>

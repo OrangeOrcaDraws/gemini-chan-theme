@@ -1,0 +1,66 @@
+# Gemini-chan Elements — Antigravity UI Theme Trilogy
+
+A three-theme UI plugin for **Google Antigravity** inspired by Gemini 4's chemical elements: **Carbon (`06 C`)**, **Neon (`10 Ne`)**, and **Helium (`02 He`)**.
+
+Built for long daily coding sessions first — low-glare charcoal dark surfaces and soft mist light surfaces paired with 2K ethereal zero-gravity Gemini-chan Home wallpapers, character-free orbital Chat backgrounds, and subtle animated SVG atomic orbitals.
+
+Pairs seamlessly with the **[Gemini-chan & Claude-chan Antigravity Pet](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet)** sidebar plugin (the sidecar inherits the active theme palette automatically).
+
+---
+
+## Included Themes
+
+| Theme | Mode | Element & Spectrum | Palette Vibe |
+| --- | --- | --- | --- |
+| **Gemini · Carbon** | Dark | `06 C` · Graphene & diamond refraction | Low-glare charcoal `#1A1B1F` with warm gold hairlines and cobalt accents |
+| **Gemini · Neon** | Dark | `10 Ne` · `640 nm` neon discharge glow | Deep indigo-charcoal `#191B24` with muted crimson-coral & violet accents |
+| **Gemini · Helium** | Light | `02 He` · Ice-blue & `587.6 nm` D3 gold | Clean cool mist `#F3F5F9` with crisp slate text and aurora blue accents |
+
+### Design Details
+- **Home vs. Chat split**: Full 2K (`2048×1536`) Gemini-chan artwork with periodic table & emission spectrum overlays on the **New Chat** home screen; once you start chatting, Gemini-chan steps aside and leaves clean, character-free orbital arcs so text and code stay sharp.
+- **Native CSS-animated SVG accents**: Slowly orbiting electron shells (`2,4` for Carbon, `2,8` for Neon, `2` for Helium) in the top-right corner plus soft drifting motes above the composer — zero scripts, zero prompt tokens, respects `prefers-reduced-motion`.
+- **Eye-friendly WCAG AA contrast**: Tuned for all-day reading without harsh pure-white text or jarring syntax overrides.
+
+---
+
+## Installation
+
+### Quick Install (macOS / Linux)
+
+Clone straight into your global Antigravity plugins directory:
+
+```bash
+git clone https://github.com/OrangeOrcaDraws/gemini-chan-theme.git ~/.gemini/config/plugins/gemini-chan-theme
+```
+
+### Apply in Antigravity
+
+1. Open **Plugins** in Antigravity (or **Settings > Appearance > Preset**).
+2. Find **Gemini-chan Elements** and click **Apply** on **Gemini · Carbon**, **Gemini · Neon**, or **Gemini · Helium**.
+3. Open **New Conversation** to see the 2K Home wallpaper, and any active conversation to see the orbital Chat background and animated atomic emblem.
+
+To switch back anytime, select **Default** (or any other preset) under **Settings > Appearance > Preset**.
+
+---
+
+## Preview
+
+### Gemini · Carbon (`06 C`, Dark)
+![Gemini Carbon Home](previews/01_carbon_home.png)
+![Gemini Carbon Chat and Synced Pet](previews/04_carbon_chat_pet.png)
+
+### Gemini · Neon (`10 Ne`, Dark)
+![Gemini Neon Home](previews/02_neon_home.png)
+![Gemini Neon Chat and Synced Pet](previews/05_neon_chat_pet.png)
+
+### Gemini · Helium (`02 He`, Light)
+![Gemini Helium Home](previews/03_helium_home.png)
+![Gemini Helium Chat and Synced Pet](previews/06_helium_chat_pet.png)
+
+---
+
+## License & Credits
+
+- **Plugin configuration & SVG animations**: MIT License (see [LICENSE](LICENSE)).
+- **Gemini-chan artwork & wallpapers**: Created by [@OrangeOrcaDraws](https://x.com/OrangeOrcaDraws), shared under CC BY-NC-SA 4.0 for personal theme use.
+- LLM-chan character concepts are inspired by ZipZipPipe & the open LLM-chan community (CC BY-NC-SA 4.0).

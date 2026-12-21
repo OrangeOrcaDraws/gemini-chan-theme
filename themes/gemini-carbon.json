@@ -1,0 +1,40 @@
+{
+  "id": "gemini-carbon",
+  "label": "Gemini · Carbon",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1A1B1F",
+    "foreground": "#C6C8CE",
+    "primary": "#3D6CD4",
+    "primaryForeground": "#FFFFFF",
+    "sidebar": "#1F2126",
+    "card": "#24262C",
+    "homeGlow": "#E2C07D16",
+    "border": "#C8D0E018",
+    "cardBorder": "#E2C07D2B",
+    "success": "#53B986",
+    "warning": "#DFB864",
+    "error": "#DE6E6A",
+    "sidebarStrong": "#1B1D22",
+    "cardStrong": "#2A2D34",
+    "borderStrong": "#C8D0E02E",
+    "cardBorderStrong": "#E2C07D4A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-carbon.webp",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/chat-carbon.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chatColumn": {
+      "src": "assets/chatcol-carbon.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

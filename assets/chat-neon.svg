@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bg-n1" cx="82%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#EB7C8E" stop-opacity="0.14"/>
+      <stop offset="48%" stop-color="#B89CF5" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#191B24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bg-n2" cx="16%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#B89CF5" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#EB7C8E" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#191B24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="n-ring-a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B89CF5" stop-opacity="0.05"/>
+      <stop offset="48%" stop-color="#EB7C8E" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FF8D76" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="n-ring-b" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EB7C8E" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#B89CF5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#EB7C8E" stop-opacity="0.03"/>
+    </linearGradient>
+    <style>
+      .drift { animation: drift 17s ease-in-out infinite; }
+      .pulse-slow { animation: pulse 10s ease-in-out infinite; }
+      @keyframes drift {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .drift, .pulse-slow { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg-n1)"/>
+  <rect width="1600" height="1000" fill="url(#bg-n2)"/>
+
+  <!-- Sweeping neon orbital arcs -->
+  <g class="drift" fill="none" stroke-linecap="round">
+    <ellipse cx="1220" cy="340" rx="680" ry="230" transform="rotate(-22 1220 340)" stroke="url(#n-ring-a)" stroke-width="1.35"/>
+    <ellipse cx="1220" cy="340" rx="510" ry="170" transform="rotate(-22 1220 340)" stroke="url(#n-ring-b)" stroke-width="1.05" stroke-dasharray="6 10"/>
+    <ellipse cx="1260" cy="370" rx="840" ry="290" transform="rotate(-14 1260 370)" stroke="#EB7C8E" stroke-opacity="0.085" stroke-width="0.9"/>
+    <ellipse cx="340" cy="760" rx="520" ry="165" transform="rotate(-18 340 760)" stroke="#B89CF5" stroke-opacity="0.1" stroke-width="1"/>
+  </g>
+
+  <!-- Subtle electron nodes along arcs -->
+  <g class="pulse-slow">
+    <circle cx="962" cy="182" r="3" fill="#EB7C8E" fill-opacity="0.62"/>
+    <circle cx="962" cy="182" r="8" fill="none" stroke="#EB7C8E" stroke-opacity="0.24" stroke-width="0.9"/>
+    <circle cx="1418" cy="492" r="2.6" fill="#B89CF5" fill-opacity="0.62"/>
+    <circle cx="1418" cy="492" r="7" fill="none" stroke="#B89CF5" stroke-opacity="0.24" stroke-width="0.9"/>
+    <circle cx="242" cy="652" r="2.4" fill="#FF8D76" fill-opacity="0.52"/>
+  </g>
+
+  <!-- 640nm Neon atomic emission spectrum lines tucked in top-left & bottom-right corners -->
+  <g stroke-linecap="round" stroke-opacity="0.24">
+    <line x1="88" y1="112" x2="88" y2="156" stroke="#E6B966" stroke-width="1.8"/>
+    <line x1="102" y1="100" x2="102" y2="156" stroke="#FF8D76" stroke-width="2"/>
+    <line x1="116" y1="88" x2="116" y2="156" stroke="#EB7C8E" stroke-width="2.5"/>
+    <line x1="130" y1="106" x2="130" y2="156" stroke="#B89CF5" stroke-width="1.8"/>
+    <line x1="144" y1="118" x2="144" y2="156" stroke="#899EFF" stroke-width="1.5"/>
+  </g>
+  <g stroke-linecap="round" stroke-opacity="0.18">
+    <line x1="1438" y1="790" x2="1438" y2="834" stroke="#B89CF5" stroke-width="1.6"/>
+    <line x1="1450" y1="774" x2="1450" y2="834" stroke="#EB7C8E" stroke-width="2.2"/>
+    <line x1="1462" y1="784" x2="1462" y2="834" stroke="#FF8D76" stroke-width="1.8"/>
+    <line x1="1474" y1="798" x2="1474" y2="834" stroke="#E6B966" stroke-width="1.5"/>
+  </g>
+
+  <!-- Ambient neon sparks -->
+  <g fill="#EB7C8E" fill-opacity="0.34">
+    <circle cx="1375" cy="150" r="1.8"/>
+    <circle cx="1512" cy="316" r="1.5"/>
+    <circle cx="116" cy="825" r="1.7"/>
+  </g>
+  <g fill="#B89CF5" fill-opacity="0.32">
+    <circle cx="1472" cy="432" r="1.6"/>
+    <circle cx="195" cy="264" r="1.5"/>
+    <circle cx="1352" cy="692" r="1.6"/>
+  </g>
+</svg>

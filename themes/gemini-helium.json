@@ -1,0 +1,40 @@
+{
+  "id": "gemini-helium",
+  "label": "Gemini · Helium",
+  "mode": "light",
+  "seeds": {
+    "background": "#F3F5F9",
+    "foreground": "#262D40",
+    "primary": "#3B71DC",
+    "primaryForeground": "#FFFFFF",
+    "sidebar": "#EAEFF7",
+    "card": "#FFFFFF",
+    "homeGlow": "#4E86F21A",
+    "border": "#4E86F220",
+    "cardBorder": "#4E86F230",
+    "success": "#1F8A62",
+    "warning": "#B87D14",
+    "error": "#C94A5A",
+    "sidebarStrong": "#E1E8F4",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#4E86F23D",
+    "cardBorderStrong": "#4E86F252"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-helium.webp",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/chat-helium.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chatColumn": {
+      "src": "assets/chatcol-helium.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}
