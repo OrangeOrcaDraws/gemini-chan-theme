@@ -53,13 +53,14 @@
     <ellipse cx="340" cy="760" rx="520" ry="165" transform="rotate(-18 340 760)" stroke="#E2C07D" stroke-opacity="0.09" stroke-width="1"/>
   </g>
 
-  <!-- Subtle electron nodes resting along the orbital arcs -->
+  <!-- Dimmed, soft electron nodes positioned precisely on the orbital ellipses -->
   <g class="pulse-slow">
-    <circle cx="962" cy="182" r="3" fill="#E2C07D" fill-opacity="0.55"/>
-    <circle cx="962" cy="182" r="8" fill="none" stroke="#E2C07D" stroke-opacity="0.22" stroke-width="0.9"/>
-    <circle cx="1418" cy="492" r="2.6" fill="#899EFF" fill-opacity="0.58"/>
-    <circle cx="1418" cy="492" r="7" fill="none" stroke="#899EFF" stroke-opacity="0.22" stroke-width="0.9"/>
-    <circle cx="242" cy="652" r="2.4" fill="#E2C07D" fill-opacity="0.48"/>
+    <circle cx="923.4" cy="226.7" r="3.2" fill="#E2C07D" fill-opacity="0.36"/>
+    <circle cx="923.4" cy="226.7" r="8.2" fill="none" stroke="#E2C07D" stroke-opacity="0.14" stroke-width="0.85"/>
+    <circle cx="1456.2" cy="414.6" r="3.0" fill="#899EFF" fill-opacity="0.38"/>
+    <circle cx="1456.2" cy="414.6" r="7.6" fill="none" stroke="#899EFF" stroke-opacity="0.14" stroke-width="0.85"/>
+    <circle cx="107.5" cy="674.7" r="2.8" fill="#E2C07D" fill-opacity="0.32"/>
+    <circle cx="107.5" cy="674.7" r="7.0" fill="none" stroke="#E2C07D" stroke-opacity="0.13" stroke-width="0.85"/>
   </g>
 
   <!-- Graphene hex lattice clusters in outer corners -->

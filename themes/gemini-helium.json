@@ -3,28 +3,28 @@
   "label": "Gemini · Helium",
   "mode": "light",
   "seeds": {
-    "background": "#F3F5F9",
+    "background": "#C4CDDB",
     "foreground": "#262D40",
     "primary": "#3B71DC",
     "primaryForeground": "#FFFFFF",
-    "sidebar": "#EAEFF7",
-    "card": "#FFFFFF",
-    "homeGlow": "#4E86F21A",
-    "border": "#4E86F220",
-    "cardBorder": "#4E86F230",
+    "sidebar": "#C6CFDD",
+    "card": "#D8DFE9",
+    "homeGlow": "#7A8CA848",
+    "border": "#355FA83A",
+    "cardBorder": "#355FA850",
     "success": "#1F8A62",
     "warning": "#B87D14",
     "error": "#C94A5A",
-    "sidebarStrong": "#E1E8F4",
-    "cardStrong": "#FFFFFF",
-    "borderStrong": "#4E86F23D",
-    "cardBorderStrong": "#4E86F252"
+    "sidebarStrong": "#BCC6D6",
+    "cardStrong": "#DEE4EE",
+    "borderStrong": "#355FA856",
+    "cardBorderStrong": "#355FA86C"
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-helium.webp",
+      "src": "assets/home-helium.svg",
       "rendering": "auto",
-      "opacity": 0.92
+      "opacity": 1
     },
     "chat": {
       "src": "assets/chat-helium.svg",

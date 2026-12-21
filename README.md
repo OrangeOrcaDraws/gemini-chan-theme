@@ -2,7 +2,7 @@
 
 A three-theme UI plugin for **Google Antigravity** inspired by Gemini 4's chemical elements: **Carbon (`06 C`)**, **Neon (`10 Ne`)**, and **Helium (`02 He`)**.
 
-Built for long daily coding sessions first — low-glare charcoal dark surfaces and soft mist light surfaces paired with 2K ethereal zero-gravity Gemini-chan Home wallpapers, character-free orbital Chat backgrounds, and subtle animated SVG atomic orbitals.
+Built for long daily coding sessions first — low-glare charcoal dark surfaces and calm dove-gray light surfaces paired with CSS-animated 2K zero-gravity Gemini-chan Home wallpapers, character-free orbital Chat backgrounds, and subtle animated SVG atomic orbitals.
 
 Pairs seamlessly with the **[Gemini-chan & Claude-chan Antigravity Pet](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet)** sidebar plugin (the sidecar inherits the active theme palette automatically).
 
@@ -12,12 +12,12 @@ Pairs seamlessly with the **[Gemini-chan & Claude-chan Antigravity Pet](https://
 
 | Theme | Mode | Element & Spectrum | Palette Vibe |
 | --- | --- | --- | --- |
-| **Gemini · Carbon** | Dark | `06 C` · Graphene & diamond refraction | Low-glare charcoal `#1A1B1F` with warm gold hairlines and cobalt accents |
-| **Gemini · Neon** | Dark | `10 Ne` · `640 nm` neon discharge glow | Deep indigo-charcoal `#191B24` with muted crimson-coral & violet accents |
-| **Gemini · Helium** | Light | `02 He` · Ice-blue & `587.6 nm` D3 gold | Clean cool mist `#F3F5F9` with crisp slate text and aurora blue accents |
+| **Gemini · Carbon** | Dark | `06 C` · Graphene & diamond refraction | Low-glare charcoal `#1B1C20` with warm gold hairlines and cobalt accents |
+| **Gemini · Neon** | Dark | `10 Ne` · `640 nm` neon discharge glow | Deep indigo-charcoal `#1A1C25` with muted crimson-coral & violet accents |
+| **Gemini · Helium** | Light | `02 He` · Ice-blue & `587.6 nm` D3 gold | Calm cool dove-gray `#C4CDDB` with crisp slate text and aurora blue accents |
 
 ### Design Details
-- **Home vs. Chat split**: Full 2K (`2048×1536`) Gemini-chan artwork with periodic table & emission spectrum overlays on the **New Chat** home screen; once you start chatting, Gemini-chan steps aside and leaves clean, character-free orbital arcs so text and code stay sharp.
+- **Home vs. Chat split**: Full CSS-animated 2K Gemini-chan Home wallpapers with orbiting electrons, spinning/glowing elemental catalysts, twinkling stars, and vertical rising prisms/bubbles on the **New Chat** home screen; once you start chatting, Gemini-chan steps aside and leaves clean, character-free orbital arcs so text and code stay sharp.
 - **Native CSS-animated SVG accents**: Slowly orbiting electron shells (`2,4` for Carbon, `2,8` for Neon, `2` for Helium) in the top-right corner plus soft drifting motes above the composer — zero scripts, zero prompt tokens, respects `prefers-reduced-motion`.
 - **Eye-friendly WCAG AA contrast**: Tuned for all-day reading without harsh pure-white text or jarring syntax overrides.
 

@@ -2,6 +2,7 @@
   "name": "gemini-chan-theme",
   "displayName": "Gemini-chan Elements",
   "version": "2.0.0",
+  "logo": "assets/logo.png",
   "description": "Gemini 4 Elements UI theme trilogy for Antigravity — Carbon (6 C, Dark), Neon (10 Ne, Dark), and Helium (2 He, Light). Eye-friendly daily palettes paired with ethereal zero-gravity wallpapers, atomic orbitals, and real emission spectra.",
   "author": {
     "name": "OrangeOrcaDraws",

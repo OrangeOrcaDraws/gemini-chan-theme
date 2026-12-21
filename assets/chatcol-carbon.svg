@@ -1,26 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" preserveAspectRatio="xMidYMid meet">
   <defs>
     <radialGradient id="c-glow" cx="50%" cy="100%" r="55%" fx="50%" fy="98%">
-      <stop offset="0%" stop-color="#E2C07D" stop-opacity="0.16"/>
-      <stop offset="48%" stop-color="#899EFF" stop-opacity="0.06"/>
+      <stop offset="0%" stop-color="#E2C07D" stop-opacity="0.14"/>
+      <stop offset="48%" stop-color="#899EFF" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#1A1B1F" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="c-star" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#899EFF"/>
-      <stop offset="50%" stop-color="#E2C07D"/>
-      <stop offset="100%" stop-color="#CFA1FE"/>
+      <stop offset="0%" stop-color="#DCE8FF"/>
+      <stop offset="50%" stop-color="#F2D99B"/>
+      <stop offset="100%" stop-color="#FFF9E8"/>
+    </linearGradient>
+    <linearGradient id="c-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#B8CCFF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#F2D99B" stop-opacity="0.11"/>
     </linearGradient>
     <style>
       .breathe { animation: breathe 7.5s ease-in-out infinite; transform-origin: 450px 850px; }
       .orbit-slow { animation: spin 26s linear infinite; transform-origin: 734px 44px; }
       .orbit-fast { animation: spin-rev 14s linear infinite; transform-origin: 734px 44px; }
       .orbit-tilt { animation: spin 34s linear infinite; transform-origin: 734px 44px; }
-      .star-pulse { animation: twinkle 4.6s ease-in-out infinite; transform-origin: 846px 44px; }
-      .p1 { animation: rise 9s ease-in-out infinite; }
-      .p2 { animation: rise 11s ease-in-out 2.5s infinite; }
-      .p3 { animation: rise 8.5s ease-in-out 5s infinite; }
-      .p4 { animation: rise 12s ease-in-out 1.2s infinite; }
-      .p5 { animation: rise 10s ease-in-out 6.4s infinite; }
+      .star-blink { animation: star-blink 4.8s ease-in-out infinite; transform-origin: 846px 44px; }
+      .star-dot { animation: star-blink 4.8s ease-in-out -1.6s infinite; transform-origin: 857px 36px; }
+
+      /* Four organic travel distances (~12% to ~32% height) */
+      .r-far  { animation: rise-far 15s linear infinite; }
+      .r-tall { animation: rise-tall 12.5s linear infinite; }
+      .r-mid  { animation: rise-mid 10s linear infinite; }
+      .r-low  { animation: rise-low 7.8s ease-in-out infinite; }
+
       @keyframes breathe {
         0%, 100% { opacity: 0.72; }
         50% { opacity: 1; }
@@ -33,23 +41,42 @@
         from { transform: rotate(360deg); }
         to { transform: rotate(0deg); }
       }
-      @keyframes twinkle {
-        0%, 100% { opacity: 0.65; transform: scale(0.94); }
-        50% { opacity: 1; transform: scale(1.08); }
+      @keyframes star-blink {
+        0%, 15%, 85%, 100% { opacity: 0.12; transform: scale(0.76); }
+        50% { opacity: 0.96; transform: scale(1.08); }
       }
-      @keyframes rise {
-        0% { transform: translateY(35px); opacity: 0; }
-        24% { opacity: 0.58; }
-        76% { opacity: 0.38; }
-        100% { transform: translateY(-95px); opacity: 0; }
+      @keyframes rise-far {
+        0%   { transform: translateY(45px); opacity: 0; }
+        14%  { opacity: 0.78; }
+        80%  { opacity: 0.46; }
+        100% { transform: translateY(-285px); opacity: 0; }
+      }
+      @keyframes rise-tall {
+        0%   { transform: translateY(40px); opacity: 0; }
+        16%  { opacity: 0.74; }
+        78%  { opacity: 0.44; }
+        100% { transform: translateY(-220px); opacity: 0; }
+      }
+      @keyframes rise-mid {
+        0%   { transform: translateY(36px); opacity: 0; }
+        18%  { opacity: 0.7; }
+        76%  { opacity: 0.4; }
+        100% { transform: translateY(-160px); opacity: 0; }
+      }
+      @keyframes rise-low {
+        0%   { transform: translateY(30px); opacity: 0; }
+        22%  { opacity: 0.64; }
+        74%  { opacity: 0.36; }
+        100% { transform: translateY(-102px); opacity: 0; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .breathe, .orbit-slow, .orbit-fast, .orbit-tilt, .star-pulse, .p1, .p2, .p3, .p4, .p5 { animation: none; }
+        .breathe, .orbit-slow, .orbit-fast, .orbit-tilt, .star-blink, .star-dot,
+        .r-far, .r-tall, .r-mid, .r-low { animation: none; }
       }
     </style>
   </defs>
 
-  <!-- Top-right fixed emblem: 06 Carbon orbital (2,4) + Gemini star (never clipped by composer growth!) -->
+  <!-- Top-right fixed emblem: 06 Carbon orbital (2,4) + breathing-blinking Gemini star -->
   <g>
     <circle cx="734" cy="44" r="24" fill="none" stroke="#E2C07D" stroke-opacity="0.14" stroke-width="0.8"/>
     <circle cx="734" cy="44" r="19" fill="none" stroke="#E2C07D" stroke-opacity="0.28" stroke-width="0.95" stroke-dasharray="3 3"/>
@@ -68,28 +95,60 @@
     </g>
     <text x="768" y="40" fill="#E2C07D" fill-opacity="0.65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.4">06 C</text>
     <text x="768" y="52" fill="#C6C8CE" fill-opacity="0.4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="7.8" letter-spacing="1">CARBON</text>
-    <g class="star-pulse">
-      <path d="M846,34 Q846,44 856,44 Q846,44 846,54 Q846,44 836,44 Q846,44 846,34 Z" fill="url(#c-star)" fill-opacity="0.88"/>
-      <circle cx="857" cy="36" r="1.2" fill="#E2C07D" fill-opacity="0.65"/>
+    <g class="star-blink">
+      <path d="M846,34 Q846,44 856,44 Q846,44 846,54 Q846,44 836,44 Q846,44 846,34 Z" fill="url(#c-star)"/>
     </g>
+    <circle class="star-dot" cx="857" cy="36" r="1.3" fill="#F2D99B"/>
   </g>
 
-  <!-- Soft bottom composer aura + drifting diamond motes (adapts seamlessly to any composer height) -->
+  <!-- Soft bottom composer aura + 11 varied diamonds (solid soft, faceted glass, hollow wireframe) at organic X & travel heights -->
   <ellipse class="breathe" cx="450" cy="860" rx="430" ry="125" fill="url(#c-glow)"/>
-  <g class="p1">
-    <polygon points="320,760 324,753 328,760 324,767" fill="#E2C07D" fill-opacity="0.5"/>
+
+  <!-- 1. Solid soft champagne diamond (far rise) -->
+  <g class="r-far" style="animation-duration:15.4s;animation-delay:-2.1s">
+    <polygon points="128,790 132,783 136,790 132,797" fill="#E2C07D" fill-opacity="0.52"/>
   </g>
-  <g class="p2">
-    <polygon points="432,768 435,763 438,768 435,773" fill="#899EFF" fill-opacity="0.52"/>
+  <!-- 2. Faceted glass diamond (mid rise) -->
+  <g class="r-mid" style="animation-duration:10.3s;animation-delay:-6.8s">
+    <polygon points="214,782 219,773 224,782 219,791" fill="url(#c-glass)" stroke="#DCE8FF" stroke-width="0.9" stroke-opacity="0.72"/>
+    <polygon points="219,773 224,782 219,782" fill="#FFFFFF" fill-opacity="0.28"/>
   </g>
-  <g class="p3">
-    <polygon points="548,756 552.5,748 557,756 552.5,764" fill="none" stroke="#E2C07D" stroke-opacity="0.55" stroke-width="1"/>
+  <!-- 3. Small hollow outline (low rise) -->
+  <g class="r-low" style="animation-duration:8.1s;animation-delay:-1.2s">
+    <polygon points="278,796 281.5,790 285,796 281.5,802" fill="none" stroke="#F2D99B" stroke-width="0.85" stroke-opacity="0.65"/>
   </g>
-  <g class="p4">
-    <polygon points="658,764 661,759 664,764 661,769" fill="#CFA1FE" fill-opacity="0.48"/>
+  <!-- 4. Solid soft ice-blue diamond (tall rise) -->
+  <g class="r-tall" style="animation-duration:12.9s;animation-delay:-9.4s">
+    <polygon points="366,786 369.5,780 373,786 369.5,792" fill="#899EFF" fill-opacity="0.48"/>
   </g>
-  <g class="p5">
-    <circle cx="382" cy="772" r="1.6" fill="#E2C07D" fill-opacity="0.6"/>
-    <circle cx="604" cy="770" r="1.5" fill="#899EFF" fill-opacity="0.6"/>
+  <!-- 5. Faceted glass diamond (far rise) -->
+  <g class="r-far" style="animation-duration:16.2s;animation-delay:-4.7s">
+    <polygon points="402,780 407.5,770 413,780 407.5,790" fill="url(#c-glass)" stroke="#F2D99B" stroke-width="0.95" stroke-opacity="0.74"/>
+    <polygon points="407.5,770 413,780 407.5,780" fill="#FFFFFF" fill-opacity="0.3"/>
+  </g>
+  <!-- 6. Solid tiny warm-white diamond (low rise) -->
+  <g class="r-low" style="animation-duration:7.6s;animation-delay:-5.3s">
+    <polygon points="476,794 479,789 482,794 479,799" fill="#FFF3CE" fill-opacity="0.54"/>
+  </g>
+  <!-- 7. Hollow ice-blue wireframe (tall rise) -->
+  <g class="r-tall" style="animation-duration:13.4s;animation-delay:-0.9s">
+    <polygon points="534,785 538.5,777 543,785 538.5,793" fill="none" stroke="#B8CCFF" stroke-width="0.9" stroke-opacity="0.68"/>
+  </g>
+  <!-- 8. Solid champagne diamond (mid rise) -->
+  <g class="r-mid" style="animation-duration:9.7s;animation-delay:-7.4s">
+    <polygon points="608,791 612,784 616,791 612,798" fill="#E2C07D" fill-opacity="0.5"/>
+  </g>
+  <!-- 9. Faceted glass diamond (far rise) -->
+  <g class="r-far" style="animation-duration:14.8s;animation-delay:-11.6s">
+    <polygon points="658,784 663,775 668,784 663,793" fill="url(#c-glass)" stroke="#DCE8FF" stroke-width="0.95" stroke-opacity="0.72"/>
+    <polygon points="663,775 668,784 663,784" fill="#FFFFFF" fill-opacity="0.26"/>
+  </g>
+  <!-- 10. Solid soft ice-blue diamond (low rise) -->
+  <g class="r-low" style="animation-duration:8.5s;animation-delay:-3.8s">
+    <polygon points="734,795 737,790 740,795 737,800" fill="#899EFF" fill-opacity="0.46"/>
+  </g>
+  <!-- 11. Hollow champagne wireframe (mid rise) -->
+  <g class="r-mid" style="animation-duration:11.1s;animation-delay:-8.2s">
+    <polygon points="792,787 796.5,779 801,787 796.5,795" fill="none" stroke="#F2D99B" stroke-width="0.9" stroke-opacity="0.68"/>
   </g>
 </svg>

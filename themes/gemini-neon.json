@@ -3,26 +3,26 @@
   "label": "Gemini · Neon",
   "mode": "dark",
   "seeds": {
-    "background": "#191B24",
+    "background": "#1A1C25",
     "foreground": "#C6C8D2",
     "primary": "#B84967",
     "primaryForeground": "#FFFFFF",
-    "sidebar": "#1E202B",
-    "card": "#232633",
+    "sidebar": "#1B1D27",
+    "card": "#202330",
     "homeGlow": "#EB7C8E18",
-    "border": "#B89CF51A",
-    "cardBorder": "#EB7C8E30",
+    "border": "#B89CF51C",
+    "cardBorder": "#EB7C8E2A",
     "success": "#56BD8E",
     "warning": "#E6B966",
     "error": "#E86F7D",
-    "sidebarStrong": "#1A1C26",
-    "cardStrong": "#292D3C",
+    "sidebarStrong": "#181A23",
+    "cardStrong": "#262938",
     "borderStrong": "#B89CF533",
-    "cardBorderStrong": "#EB7C8E52"
+    "cardBorderStrong": "#EB7C8E4C"
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-neon.webp",
+      "src": "assets/home-neon.svg",
       "rendering": "auto",
       "opacity": 0.92
     },

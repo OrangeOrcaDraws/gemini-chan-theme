@@ -3,21 +3,21 @@
     <radialGradient id="bg-h1" cx="82%" cy="22%" r="52%">
       <stop offset="0%" stop-color="#4E86F2" stop-opacity="0.13"/>
       <stop offset="52%" stop-color="#D49A2A" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#F3F5F9" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#C8D1DF" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="bg-h2" cx="16%" cy="82%" r="48%">
       <stop offset="0%" stop-color="#D49A2A" stop-opacity="0.075"/>
       <stop offset="55%" stop-color="#4E86F2" stop-opacity="0.03"/>
-      <stop offset="100%" stop-color="#F3F5F9" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#C8D1DF" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="h-ring-a" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#4E86F2" stop-opacity="0.05"/>
-      <stop offset="48%" stop-color="#3B71DC" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#2B5EC9" stop-opacity="0.38"/>
       <stop offset="100%" stop-color="#D49A2A" stop-opacity="0.06"/>
     </linearGradient>
     <linearGradient id="h-ring-b" x1="100%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#D49A2A" stop-opacity="0.2"/>
-      <stop offset="50%" stop-color="#3B71DC" stop-opacity="0.15"/>
+      <stop offset="0%" stop-color="#B87E14" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#2B5EC9" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#4E86F2" stop-opacity="0.03"/>
     </linearGradient>
     <style>
@@ -37,22 +37,25 @@
     </style>
   </defs>
 
+  <rect width="1600" height="1000" fill="#C8D1DF" fill-opacity="0.76"/>
   <rect width="1600" height="1000" fill="url(#bg-h1)"/>
   <rect width="1600" height="1000" fill="url(#bg-h2)"/>
 
   <!-- Sweeping helium orbital arcs -->
   <g class="drift" fill="none" stroke-linecap="round">
-    <ellipse cx="1220" cy="340" rx="680" ry="230" transform="rotate(-22 1220 340)" stroke="url(#h-ring-a)" stroke-width="1.35"/>
-    <ellipse cx="1220" cy="340" rx="510" ry="170" transform="rotate(-22 1220 340)" stroke="url(#h-ring-b)" stroke-width="1.05" stroke-dasharray="7 11"/>
-    <ellipse cx="340" cy="760" rx="520" ry="165" transform="rotate(-18 340 760)" stroke="#3B71DC" stroke-opacity="0.1" stroke-width="1"/>
+    <ellipse cx="1220" cy="340" rx="680" ry="230" transform="rotate(-22 1220 340)" stroke="url(#h-ring-a)" stroke-width="1.75"/>
+    <ellipse cx="1220" cy="340" rx="510" ry="170" transform="rotate(-22 1220 340)" stroke="url(#h-ring-b)" stroke-width="1.35" stroke-dasharray="7 11"/>
+    <ellipse cx="340" cy="760" rx="520" ry="165" transform="rotate(-18 340 760)" stroke="#2B5EC9" stroke-opacity="0.24" stroke-width="1.35"/>
   </g>
 
-  <!-- Subtle orbital electron nodes -->
+  <!-- Dimmed, soft electron nodes positioned precisely on the orbital ellipses -->
   <g class="pulse-slow">
-    <circle cx="962" cy="182" r="3" fill="#3B71DC" fill-opacity="0.55"/>
-    <circle cx="962" cy="182" r="8" fill="none" stroke="#3B71DC" stroke-opacity="0.22" stroke-width="0.9"/>
-    <circle cx="1418" cy="492" r="2.8" fill="#D49A2A" fill-opacity="0.58"/>
-    <circle cx="1418" cy="492" r="7.5" fill="none" stroke="#D49A2A" stroke-opacity="0.22" stroke-width="0.9"/>
+    <circle cx="923.4" cy="226.7" r="3.2" fill="#3B71DC" fill-opacity="0.50"/>
+    <circle cx="923.4" cy="226.7" r="8.2" fill="none" stroke="#3B71DC" stroke-opacity="0.26" stroke-width="0.85"/>
+    <circle cx="1456.2" cy="414.6" r="3.0" fill="#D49A2A" fill-opacity="0.52"/>
+    <circle cx="1456.2" cy="414.6" r="7.6" fill="none" stroke="#D49A2A" stroke-opacity="0.26" stroke-width="0.85"/>
+    <circle cx="107.5" cy="674.7" r="2.8" fill="#3B71DC" fill-opacity="0.46"/>
+    <circle cx="107.5" cy="674.7" r="7.0" fill="none" stroke="#3B71DC" stroke-opacity="0.24" stroke-width="0.85"/>
   </g>
 
   <!-- Buoyant translucent helium rings in outer margins -->

@@ -48,13 +48,14 @@
     <ellipse cx="340" cy="760" rx="520" ry="165" transform="rotate(-18 340 760)" stroke="#B89CF5" stroke-opacity="0.1" stroke-width="1"/>
   </g>
 
-  <!-- Subtle electron nodes along arcs -->
+  <!-- Dimmed, soft electron nodes positioned precisely on the orbital ellipses -->
   <g class="pulse-slow">
-    <circle cx="962" cy="182" r="3" fill="#EB7C8E" fill-opacity="0.62"/>
-    <circle cx="962" cy="182" r="8" fill="none" stroke="#EB7C8E" stroke-opacity="0.24" stroke-width="0.9"/>
-    <circle cx="1418" cy="492" r="2.6" fill="#B89CF5" fill-opacity="0.62"/>
-    <circle cx="1418" cy="492" r="7" fill="none" stroke="#B89CF5" stroke-opacity="0.24" stroke-width="0.9"/>
-    <circle cx="242" cy="652" r="2.4" fill="#FF8D76" fill-opacity="0.52"/>
+    <circle cx="923.4" cy="226.7" r="3.2" fill="#EB7C8E" fill-opacity="0.38"/>
+    <circle cx="923.4" cy="226.7" r="8.2" fill="none" stroke="#EB7C8E" stroke-opacity="0.14" stroke-width="0.85"/>
+    <circle cx="1456.2" cy="414.6" r="3.0" fill="#B89CF5" fill-opacity="0.38"/>
+    <circle cx="1456.2" cy="414.6" r="7.6" fill="none" stroke="#B89CF5" stroke-opacity="0.14" stroke-width="0.85"/>
+    <circle cx="107.5" cy="674.7" r="2.8" fill="#FF8D76" fill-opacity="0.34"/>
+    <circle cx="107.5" cy="674.7" r="7.0" fill="none" stroke="#FF8D76" stroke-opacity="0.13" stroke-width="0.85"/>
   </g>
 
   <!-- 640nm Neon atomic emission spectrum lines tucked in top-left & bottom-right corners -->
