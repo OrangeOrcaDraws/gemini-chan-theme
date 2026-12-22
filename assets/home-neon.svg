@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1536" preserveAspectRatio="xMidYMid slice">
+<svg xmlns="http://www.w3.org/2000/svg"><svg width="100%" height="100%" viewBox="0 0 2048 1536" preserveAspectRatio="xMidYMin slice">
   <defs>
     <linearGradient id="ne-glass" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
@@ -291,4 +291,4 @@
     <g class="star-blink" style="transform-origin:435px 1020px;animation-duration:5.3s;animation-delay:-2.2s"><circle cx="435" cy="1020" r="7.2" fill="url(#ne-star-halo)"/><path d="M435,1008 Q436.68,1018.32 447,1020 Q436.68,1021.68 435,1032 Q433.32,1021.68 423,1020 Q433.32,1018.32 435,1008 Z" fill="#FFB5C2"/></g>
     <g class="star-blink" style="transform-origin:870px 1070px;animation-duration:5.9s;animation-delay:-4.3s"><circle cx="870" cy="1070" r="6.6" fill="url(#ne-star-halo)"/><path d="M870,1059 Q871.54,1068.46 881,1070 Q871.54,1071.54 870,1081 Q868.46,1071.54 859,1070 Q868.46,1068.46 870,1059 Z" fill="#D8C6FF"/></g>
   </g>
-</svg>
+</svg></svg>

@@ -33,6 +33,22 @@ Clone straight into your global Antigravity plugins directory:
 git clone https://github.com/OrangeOrcaDraws/gemini-chan-theme.git ~/.gemini/config/plugins/gemini-chan-theme
 ```
 
+### Quick Install (Windows)
+
+**PowerShell:**
+
+```powershell
+git clone https://github.com/OrangeOrcaDraws/gemini-chan-theme.git "$env:USERPROFILE\.gemini\config\plugins\gemini-chan-theme"
+```
+
+**Command Prompt (CMD):**
+
+```cmd
+git clone https://github.com/OrangeOrcaDraws/gemini-chan-theme.git "%USERPROFILE%\.gemini\config\plugins\gemini-chan-theme"
+```
+
+**Without Git (ZIP download):** Click **Code → Download ZIP**, extract the archive into `%USERPROFILE%\.gemini\config\plugins\gemini-chan-theme\` so `plugin.json` sits directly inside that folder (not nested inside an extra subfolder), then restart Antigravity if the plugin does not appear immediately.
+
 ### Apply in Antigravity
 
 1. Open **Plugins** in Antigravity (or **Settings > Appearance > Preset**).
