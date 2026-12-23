@@ -1,10 +1,24 @@
 # Gemini-chan Elements — Antigravity UI Theme Trilogy
 
-A three-theme UI plugin for **Google Antigravity** inspired by Gemini 4's chemical elements: **Carbon (`06 C`)**, **Neon (`10 Ne`)**, and **Helium (`02 He`)**.
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-Built for long daily coding sessions first — low-glare charcoal dark surfaces and calm dove-gray light surfaces paired with CSS-animated 2K zero-gravity Gemini-chan Home wallpapers, character-free orbital Chat backgrounds, and subtle animated SVG atomic orbitals.
+A three-theme UI plugin for **Google Antigravity** inspired by Gemini 4's chemical elements: **Carbon (`06 C`)**, **Neon (`10 Ne`)**, and **Helium (`02 He`)**. Pairs seamlessly with the **[Gemini-chan & Claude-chan Antigravity Pet](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet)** sidebar plugin.
 
-Pairs seamlessly with the **[Gemini-chan & Claude-chan Antigravity Pet](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet)** sidebar plugin (the sidecar inherits the active theme palette automatically).
+---
+
+## Preview
+
+### Gemini · Carbon (`06 C`, Dark)
+![Gemini Carbon Home](previews/01_carbon_home.png)
+![Gemini Carbon Chat and Synced Pet](previews/04_carbon_chat_pet.png)
+
+### Gemini · Neon (`10 Ne`, Dark)
+![Gemini Neon Home](previews/02_neon_home.png)
+![Gemini Neon Chat and Synced Pet](previews/05_neon_chat_pet.png)
+
+### Gemini · Helium (`02 He`, Light)
+![Gemini Helium Home](previews/03_helium_home.png)
+![Gemini Helium Chat and Synced Pet](previews/06_helium_chat_pet.png)
 
 ---
 
@@ -17,9 +31,10 @@ Pairs seamlessly with the **[Gemini-chan & Claude-chan Antigravity Pet](https://
 | **Gemini · Helium** | Light | `02 He` · Ice-blue & `587.6 nm` D3 gold | Calm cool dove-gray `#C4CDDB` with crisp slate text and aurora blue accents |
 
 ### Design Details
-- **Home vs. Chat split**: Full CSS-animated 2K Gemini-chan Home wallpapers with orbiting electrons, spinning/glowing elemental catalysts, twinkling stars, and vertical rising prisms/bubbles on the **New Chat** home screen; once you start chatting, Gemini-chan steps aside and leaves clean, character-free orbital arcs so text and code stay sharp.
+- **Built for daily coding**: Low-glare charcoal dark surfaces and calm dove-gray light surfaces tuned to WCAG AA contrast for long sessions without harsh pure-white text or jarring syntax overrides.
+- **Home vs. Chat split**: Full CSS-animated 2K zero-gravity Gemini-chan Home wallpapers with orbiting electrons, spinning/glowing elemental catalysts, twinkling stars, and vertical rising prisms/bubbles on the **New Chat** home screen; once you start chatting, Gemini-chan steps aside and leaves clean, character-free orbital arcs so text and code stay sharp.
 - **Native CSS-animated SVG accents**: Slowly orbiting electron shells (`2,4` for Carbon, `2,8` for Neon, `2` for Helium) in the top-right corner plus soft drifting motes above the composer — zero scripts, zero prompt tokens, respects `prefers-reduced-motion`.
-- **Eye-friendly WCAG AA contrast**: Tuned for all-day reading without harsh pure-white text or jarring syntax overrides.
+- **Automatic pet sync**: When paired with **[Gemini-chan & Claude-chan Antigravity Pet](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet)**, the sidecar inherits the active theme palette automatically.
 
 ---
 
@@ -49,6 +64,16 @@ git clone https://github.com/OrangeOrcaDraws/gemini-chan-theme.git "%USERPROFILE
 
 **Without Git (ZIP download):** Click **Code → Download ZIP**, extract the archive into `%USERPROFILE%\.gemini\config\plugins\gemini-chan-theme\` so `plugin.json` sits directly inside that folder (not nested inside an extra subfolder), then restart Antigravity if the plugin does not appear immediately.
 
+### Update
+
+```bash
+# macOS / Linux
+git -C ~/.gemini/config/plugins/gemini-chan-theme pull
+
+# Windows (PowerShell)
+git -C "$env:USERPROFILE\.gemini\config\plugins\gemini-chan-theme" pull
+```
+
 ### Apply in Antigravity
 
 1. Open **Plugins** in Antigravity (or **Settings > Appearance > Preset**).
@@ -56,22 +81,6 @@ git clone https://github.com/OrangeOrcaDraws/gemini-chan-theme.git "%USERPROFILE
 3. Open **New Conversation** to see the 2K Home wallpaper, and any active conversation to see the orbital Chat background and animated atomic emblem.
 
 To switch back anytime, select **Default** (or any other preset) under **Settings > Appearance > Preset**.
-
----
-
-## Preview
-
-### Gemini · Carbon (`06 C`, Dark)
-![Gemini Carbon Home](previews/01_carbon_home.png)
-![Gemini Carbon Chat and Synced Pet](previews/04_carbon_chat_pet.png)
-
-### Gemini · Neon (`10 Ne`, Dark)
-![Gemini Neon Home](previews/02_neon_home.png)
-![Gemini Neon Chat and Synced Pet](previews/05_neon_chat_pet.png)
-
-### Gemini · Helium (`02 He`, Light)
-![Gemini Helium Home](previews/03_helium_home.png)
-![Gemini Helium Chat and Synced Pet](previews/06_helium_chat_pet.png)
 
 ---
 
