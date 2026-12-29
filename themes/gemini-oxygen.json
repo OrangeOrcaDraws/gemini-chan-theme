@@ -1,0 +1,40 @@
+{
+  "id": "gemini-oxygen",
+  "label": "Gemini · Oxygen",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1A1C20",
+    "foreground": "#C8CCD2",
+    "primary": "#3B79B8",
+    "primaryForeground": "#FFFFFF",
+    "sidebar": "#1B1D22",
+    "card": "#21242A",
+    "homeGlow": "#8BBCE814",
+    "border": "#C6CEDC1A",
+    "cardBorder": "#8BBCE824",
+    "success": "#53B986",
+    "warning": "#DFB864",
+    "error": "#DE6E6A",
+    "sidebarStrong": "#17191D",
+    "cardStrong": "#272B33",
+    "borderStrong": "#C6CEDC2E",
+    "cardBorderStrong": "#8BBCE842"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-oxygen.webp",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/chat-oxygen.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chatColumn": {
+      "src": "assets/chatcol-oxygen.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

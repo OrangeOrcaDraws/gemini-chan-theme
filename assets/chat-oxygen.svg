@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bg-o1" cx="82%" cy="20%" r="52%">
+      <stop offset="0%" stop-color="#7AAEE0" stop-opacity="0.07"/>
+      <stop offset="50%" stop-color="#9AC0DF" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#1A1C20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bg-o2" cx="16%" cy="84%" r="48%">
+      <stop offset="0%" stop-color="#E4C88D" stop-opacity="0.055"/>
+      <stop offset="55%" stop-color="#8ABCE8" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#1A1C20" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="o-ring-a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8ABCE8" stop-opacity="0.04"/>
+      <stop offset="48%" stop-color="#9AC8EC" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#E4C88D" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="o-ring-b" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E4C88D" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#8ABCE8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#B8D4E8" stop-opacity="0.03"/>
+    </linearGradient>
+    <style>
+      .drift { animation: drift 18s ease-in-out infinite; }
+      .pulse-slow { animation: pulse 10.5s ease-in-out infinite; }
+      .sway-a { animation: sway-a 14s ease-in-out infinite; transform-origin: 70px 90px; }
+      .sway-b { animation: sway-b 16s ease-in-out infinite; transform-origin: 1520px 920px; }
+      @keyframes drift {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes sway-a {
+        0%, 100% { transform: rotate(-1.2deg); }
+        50% { transform: rotate(1.4deg); }
+      }
+      @keyframes sway-b {
+        0%, 100% { transform: rotate(1.1deg); }
+        50% { transform: rotate(-1.3deg); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .drift, .pulse-slow, .sway-a, .sway-b { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg-o1)"/>
+  <rect width="1600" height="1000" fill="url(#bg-o2)"/>
+
+  <!-- Sweeping oxygen orbital arcs (clean neutral-blue & champagne) -->
+  <g class="drift" fill="none" stroke-linecap="round">
+    <ellipse cx="1220" cy="340" rx="680" ry="230" transform="rotate(-22 1220 340)" stroke="url(#o-ring-a)" stroke-width="1.3"/>
+    <ellipse cx="1220" cy="340" rx="510" ry="170" transform="rotate(-22 1220 340)" stroke="url(#o-ring-b)" stroke-width="1.0" stroke-dasharray="6 10"/>
+    <ellipse cx="1260" cy="370" rx="840" ry="290" transform="rotate(-14 1260 370)" stroke="#B8C8DC" stroke-opacity="0.075" stroke-width="0.9"/>
+    <ellipse cx="340" cy="760" rx="520" ry="165" transform="rotate(-18 340 760)" stroke="#E4C88D" stroke-opacity="0.085" stroke-width="0.95"/>
+  </g>
+
+  <!-- Soft electron nodes positioned on the orbital ellipses -->
+  <g class="pulse-slow">
+    <circle cx="923.4" cy="226.7" r="3.1" fill="#8CC6F2" fill-opacity="0.38"/>
+    <circle cx="923.4" cy="226.7" r="8.0" fill="none" stroke="#8CC6F2" stroke-opacity="0.14" stroke-width="0.85"/>
+    <circle cx="1456.2" cy="414.6" r="2.9" fill="#E4C88D" fill-opacity="0.38"/>
+    <circle cx="1456.2" cy="414.6" r="7.4" fill="none" stroke="#E4C88D" stroke-opacity="0.14" stroke-width="0.85"/>
+    <circle cx="107.5" cy="674.7" r="2.7" fill="#8CC6F2" fill-opacity="0.34"/>
+    <circle cx="107.5" cy="674.7" r="6.8" fill="none" stroke="#8CC6F2" stroke-opacity="0.13" stroke-width="0.85"/>
+  </g>
+
+  <!-- Top-left delicate botanical sprig & blossoms (champagne ivory & misty silver-blue, zero green wash) -->
+  <g class="sway-a" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Slender curving stem -->
+    <path d="M58,82 C96,128 118,176 154,238" stroke="#A6C2D8" stroke-opacity="0.16" stroke-width="1.2"/>
+    <path d="M98,136 C132,126 164,128 194,142" stroke="#A6C2D8" stroke-opacity="0.14" stroke-width="1.0"/>
+    <path d="M122,182 C92,196 74,218 64,244" stroke="#A6C2D8" stroke-opacity="0.13" stroke-width="1.0"/>
+    <!-- Fine leaf outlines -->
+    <path d="M98,136 Q120,108 148,116 Q128,138 98,136 Z" stroke="#B6CDD8" stroke-opacity="0.15" stroke-width="0.95"/>
+    <path d="M112,162 Q82,158 70,180 Q96,184 112,162 Z" stroke="#B6CDD8" stroke-opacity="0.14" stroke-width="0.95"/>
+    <path d="M142,216 Q172,202 186,218 Q162,232 142,216 Z" stroke="#B6CDD8" stroke-opacity="0.14" stroke-width="0.95"/>
+    <!-- Small 5-petal blossom at branch tip (196, 144) -->
+    <g transform="translate(196,144)" stroke="#E6CE9C" stroke-opacity="0.20" stroke-width="0.95">
+      <ellipse cx="0" cy="-9" rx="4.2" ry="7.2"/>
+      <ellipse cx="0" cy="-9" rx="4.2" ry="7.2" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-9" rx="4.2" ry="7.2" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-9" rx="4.2" ry="7.2" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-9" rx="4.2" ry="7.2" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="2.2" fill="#E6CE9C" fill-opacity="0.24" stroke="none"/>
+    </g>
+    <!-- Tiny secondary bud at (154, 240) -->
+    <g transform="translate(154,240) scale(0.72)" stroke="#EEDAD2" stroke-opacity="0.18" stroke-width="1.0">
+      <ellipse cx="0" cy="-8" rx="3.8" ry="6.5"/>
+      <ellipse cx="0" cy="-8" rx="3.8" ry="6.5" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-8" rx="3.8" ry="6.5" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-8" rx="3.8" ry="6.5" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-8" rx="3.8" ry="6.5" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="2.0" fill="#E6CE9C" fill-opacity="0.22" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Bottom-right echoing botanical sprig & blossoms -->
+  <g class="sway-b" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1536,928 C1492,872 1460,820 1420,750" stroke="#A6C2D8" stroke-opacity="0.16" stroke-width="1.25"/>
+    <path d="M1486,864 C1448,874 1416,868 1384,852" stroke="#A6C2D8" stroke-opacity="0.14" stroke-width="1.0"/>
+    <path d="M1454,812 C1488,798 1512,776 1528,748" stroke="#A6C2D8" stroke-opacity="0.13" stroke-width="1.0"/>
+    <!-- Fine leaves -->
+    <path d="M1496,876 Q1526,862 1538,838 Q1510,842 1496,876 Z" stroke="#B6CDD8" stroke-opacity="0.15" stroke-width="0.95"/>
+    <path d="M1466,830 Q1436,834 1422,814 Q1448,808 1466,830 Z" stroke="#B6CDD8" stroke-opacity="0.14" stroke-width="0.95"/>
+    <path d="M1436,780 Q1462,758 1456,734 Q1436,752 1436,780 Z" stroke="#B6CDD8" stroke-opacity="0.14" stroke-width="0.95"/>
+    <!-- Main 5-petal blossom at (1418, 748) -->
+    <g transform="translate(1418,748) scale(1.08)" stroke="#E6CE9C" stroke-opacity="0.21" stroke-width="0.95">
+      <ellipse cx="0" cy="-9.5" rx="4.4" ry="7.6"/>
+      <ellipse cx="0" cy="-9.5" rx="4.4" ry="7.6" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-9.5" rx="4.4" ry="7.6" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-9.5" rx="4.4" ry="7.6" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-9.5" rx="4.4" ry="7.6" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="2.3" fill="#E6CE9C" fill-opacity="0.26" stroke="none"/>
+    </g>
+    <!-- Secondary blossom at (1382, 850) -->
+    <g transform="translate(1382,850) scale(0.76)" stroke="#EEDAD2" stroke-opacity="0.18" stroke-width="1.0">
+      <ellipse cx="0" cy="-8.5" rx="4.0" ry="6.8"/>
+      <ellipse cx="0" cy="-8.5" rx="4.0" ry="6.8" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-8.5" rx="4.0" ry="6.8" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-8.5" rx="4.0" ry="6.8" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-8.5" rx="4.0" ry="6.8" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="2.0" fill="#E6CE9C" fill-opacity="0.22" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Quiet translucent oxygen bubble rings & drifting petal silhouettes in outer margins -->
+  <g fill="none" stroke="#9AC8EC" stroke-opacity="0.13" stroke-width="1.0">
+    <circle cx="1434" cy="272" r="22"/>
+    <circle cx="1484" cy="212" r="10"/>
+    <circle cx="128" cy="792" r="15"/>
+  </g>
+  <g fill="#EEDAD2" fill-opacity="0.16">
+    <path d="M1344,640 Q1352,632 1360,640 Q1352,646 1344,640 Z" transform="rotate(-24 1352 640)"/>
+    <path d="M226,284 Q233,277 240,284 Q233,289 226,284 Z" transform="rotate(18 233 284)"/>
+    <path d="M186,742 Q192,736 198,742 Q192,747 186,742 Z" transform="rotate(-32 192 742)"/>
+  </g>
+</svg>
